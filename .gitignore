@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.DS_Store
+# big data is downloaded via src/get_data.py, never committed
+data/*.xlsx
+data/*.zip
+data/*.csv
+data/*.parquet

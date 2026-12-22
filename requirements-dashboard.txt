@@ -1,0 +1,3 @@
+# Optional: the interactive Streamlit dashboard (src/dashboard.py)
+-r requirements.txt
+streamlit
