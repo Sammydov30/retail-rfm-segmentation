@@ -9,6 +9,10 @@
 
 ![segment shares](images/segment_shares.png)
 
+> 📊 **Spreadsheet version:** [`Retail_RFM_Segmentation.xlsx`](Retail_RFM_Segmentation.xlsx)
+> — the segment summary (formula-driven KPIs + charts) plus all 5,867 customers,
+> ready to open in Excel or upload to Google Sheets.
+
 ## Problem
 With one marketing message for everyone, budget is wasted on customers who will
 never come back and under-spent on the few who drive the revenue. Segmenting by
